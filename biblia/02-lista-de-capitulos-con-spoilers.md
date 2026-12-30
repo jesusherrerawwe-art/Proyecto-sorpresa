@@ -49,6 +49,7 @@ La historia no da años de calendario; se usa "año escolar". Lo marcado como de
 - Vacaciones de verano: rodaje y viaje a Iiyama (eps. 29–30). 26 de agosto: cumpleaños de Ruka (ep. 31).
 - Finales de agosto o inicios de septiembre (deducido): muerte de Sayuri y velorio (eps. 32–33). Septiembre (deducido): cita para animar a Chizuru y estreno (eps. 34–36).
 - 25 de octubre: comida de celebración en Daikanyama (ep. 39). Finales de noviembre (deducido): viaje a Spa Resort Hawaiians (eps. 42–53).
+
 - Diciembre a febrero (aún dentro del segundo año): tres meses sin contacto (ep. 54). 1 de marzo: reencuentro en Harajuku (ep. 55).
 
 **Año 3: tercer año**
@@ -286,7 +287,7 @@ La historia no da años de calendario; se usa "año escolar". Lo marcado como de
 - **Hueco narrativo:** La salida de la "tregua" con Ruka y los días previos a la llamada de Sumi.
 
 ### Episodio 23 — «Guía y novia» (trad.)
-*Guide and Girlfriend* · お饋しと彼女「モテカノ」 · 10 sep 2022
+*Guide and Girlfriend* · お饗しと彼女「モテカノ」 · 10 sep 2022
 - **Resumen (spoilers):** Sumi cita a Kazuya con uniforme de preparatoria: los vio en Tokyo Dome City. En un parque de mamíferos marinos hace de guía, lo lleva a un show de delfines e intenta confesarse. De noche lo lleva a un mirador romántico y le entrega su regalo de cumpleaños; al ver su reacción, Kazuya le cuenta la situación de Chizuru y ambos se emocionan. Al verla irse, Kazuya encuentra la inspiración para ayudar a Chizuru.
 - **Haren:** Sumi intenta confesarse y se detiene; su escucha empuja a Kazuya hacia Chizuru.
 - **Ecchi/fanservice:** Sumi con uniforme de preparatoria; mirador nocturno.
